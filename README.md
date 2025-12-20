@@ -1,8 +1,4 @@
-![Header](https://github.com/user-attachments/assets/d95441d5-10de-490d-8dd8-87ae54f1c0ea)
-
-<a href="(https://www.scottishtecharmy.org/)">
-  <img height="75" align="right" alt="STA" src="https://images.squarespace-cdn.com/content/v1/5e98651eeb6c5049f0d0cad4/1587375053728-HH7PUTT23XUHJVNJGHRL/Long+Format.png?format=1500w"/>
-</a>
+![Header](https://github.com/user-attachments/assets/fe4b5021-cd3a-4f43-b090-3a994e2e43e5)
 
 Hi I’m [Dougie](https://blog.dougiewougie.com) (Dʊ-gie), a Solution Architect from Scotland󠁧󠁢󠁳󠁣󠁴󠁿. I volunteer with [Scottish Tech Army](https://www.scottishtecharmy.org/).
 
