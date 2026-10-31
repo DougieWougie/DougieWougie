@@ -11,16 +11,10 @@ Building things to solve problems, from CircuitPython hardware hacks to deep lea
 ## Skills
 
 ![Python](https://www.shieldcn.dev/badge/-Python-3776AB.svg?logo=python&variant=branded&size=sm&theme=blue)
-![JavaScript](https://www.shieldcn.dev/badge/-JavaScript-F7DF1E.svg?logo=javascript&variant=branded&size=sm&theme=blue)
 ![Kotlin](https://www.shieldcn.dev/badge/-Kotlin-7F52FF.svg?logo=kotlin&variant=branded&size=sm&theme=blue)
 ![TypeScript](https://www.shieldcn.dev/badge/-TypeScript-3178C6.svg?logo=typescript&variant=branded&size=sm&theme=blue)
 ![Bash](https://www.shieldcn.dev/badge/-Bash-4EAA25.svg?logo=gnubash&variant=branded&size=sm&theme=blue)
-![PHP](https://www.shieldcn.dev/badge/-PHP-777BB4.svg?logo=php&variant=branded&size=sm&theme=blue)
-![Rust](https://www.shieldcn.dev/badge/-Rust-000000.svg?logo=rust&variant=branded&size=sm&theme=blue)
 ![React](https://www.shieldcn.dev/badge/-React-61DAFB.svg?logo=react&variant=branded&size=sm&theme=blue)
-![ESLint](https://www.shieldcn.dev/badge/-ESLint-4B32C3.svg?logo=eslint&variant=branded&size=sm&theme=blue)
-![Vite](https://www.shieldcn.dev/badge/-Vite-646CFF.svg?logo=vite&variant=branded&size=sm&theme=blue)
-![Vitest](https://www.shieldcn.dev/badge/-Vitest-6E9F18.svg?logo=vitest&variant=branded&size=sm&theme=blue)
 
 ## Featured projects
 
