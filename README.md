@@ -19,12 +19,12 @@ Building things to solve problems, from CircuitPython hardware hacks to deep lea
 ## Featured projects
 
 ### [Forage](https://github.com/DougieWougie/forage)
-<img width="800" alt="image" src="https://github.com/user-attachments/assets/0ebfe207-2d04-4e25-86ae-c739ef4b9e0e" />
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/0ebfe207-2d04-4e25-86ae-c739ef4b9e0e" />
 
 A native Android RSS reader with optional Nextcloud News sync. Local-first, no accounts, no tracking.
 
 ### [Sonora](https://github.com/DougieWougie/sonora)
-<img width="800" alt="image" src="https://github.com/user-attachments/assets/538fc217-95b4-4bf6-9e90-4585651e2521" />
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/538fc217-95b4-4bf6-9e90-4585651e2521" />
 
 An open-source podcast app for Android, built with Material 3 Expressive.
 
