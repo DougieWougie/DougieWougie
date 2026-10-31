@@ -18,14 +18,13 @@ Building things to solve problems, from CircuitPython hardware hacks to deep lea
 
 ## Featured projects
 
-| Project | What it does |
-|---|---|
-| [MouseJiggler](https://github.com/dougiewougie/MouseJiggler) | CircuitPython mouse automation for ATSAMD21 & Pico |
-| [RemoveBackground](https://github.com/dougiewougie/RemoveBackground) | Deep learning image background removal |
-| [qrgen](https://github.com/dougiewougie/qrgen) | CLI QR code generator |
-| [EmailClient](https://github.com/dougiewougie/EmailClient) | Kotlin email client |
-| [NextCloudClient](https://github.com/dougiewougie/NextCloudClient) | Kotlin Nextcloud integration |
+### [Forage](https://github.com/DougieWougie/forage)
+<img width="1600" height="529" alt="image" src="https://github.com/user-attachments/assets/0ebfe207-2d04-4e25-86ae-c739ef4b9e0e" />
+A native Android RSS reader with optional Nextcloud News sync. Local-first, no accounts, no tracking.
 
+### [Sonora](https://github.com/DougieWougie/sonora)
+<img width="845" height="234" alt="image" src="https://github.com/user-attachments/assets/538fc217-95b4-4bf6-9e90-4585651e2521" />
+An open-source podcast app for Android, built with Material 3 Expressive.
 
 ![GitHub Stats](https://img.shields.io/github/stars/dougiewougie?style=flat&label=Total%20Stars&color=222)
 ![Arctic Vault](https://img.shields.io/badge/Arctic%20Code%20Vault-Contributor-blue?style=flat)
